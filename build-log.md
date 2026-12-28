@@ -1,6 +1,6 @@
 # Personal Assistant Robot — Engineering Build Log
 
-## Dec 28, 2026 — Project Kickoff, Hardware Audit & Phase 1 BOM
+## Dec 28, 2026 — Project Kickoff, Hardware Audit & Phase 1 BOM (Day 0)
 - **Project Scope Clarified:** Building a modular indoor **Personal Home Assistant Robot** (inspired by Amazon Astro)—capable of smooth, spill-free transport, obstacle avoidance, and future expansion to an interactive display, SLAM navigation, and custom Python voice/chatbot integration.
 - **Architecture & Phase 1 Decisions:**
   - **2WD + 1 Front Caster** chosen over 4WD to eliminate tire-scrubbing vibrations during turns and keep wheel-encoder odometry accurate.
